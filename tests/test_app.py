@@ -11,7 +11,7 @@ def client():
     app = create_app()
     app.config.update(TESTING=True)
     with app.test_client() as test_client:
-    yield test_client
+        yield test_client
 
 
 def test_health(client):
